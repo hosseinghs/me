@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hossein Ghobadi Samani, English teacher and software engineer</title>
+<meta name="claude:search" content="Personal site of Hossein Ghobadi Samani, offering English lessons and software work. Visitors scroll through a 3D particle story, see what he offers and write a booking message.">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#eeedf0;--ink:#151415;--soft:#4d4b55;--line:#c9c7d0;--a:#3a2fd0;--b:#00827f}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#151415;--ink:#f3f1f6;--soft:#b5b1bf;--line:#3a3741;--a:#8f86ff;--b:#48e0d2}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#151415;--ink:#f3f1f6;--soft:#b5b1bf;--line:#3a3741;--a:#8f86ff;--b:#48e0d2}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:18px/1.6 "Inter Tight",system-ui,sans-serif}
+#scene{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+header,main{position:relative;z-index:1;padding:0 6vw}
+header{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-top:20px}
+a{color:var(--ink)}header a{text-decoration:none;margin-right:18px}
+section{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:80px 0}
+h1,h2{font-weight:800;line-height:.95;letter-spacing:-.035em;text-shadow:0 0 30px var(--bg)}
+h1{font-size:clamp(3.4rem,11vw,10rem)}h2{font-size:clamp(2.6rem,7vw,6rem);margin-bottom:36px}
+h3{font-size:1.4rem;line-height:1.2;margin-bottom:6px}
+p{color:var(--soft);max-width:46ch;text-shadow:0 0 12px var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
+.grid>div,.job{border-top:1px solid var(--line);padding-top:16px}
+.big{display:block;font-size:clamp(2.4rem,5vw,4rem);font-weight:800;color:var(--b)}
+.job{display:grid;grid-template-columns:200px 1fr;gap:16px;padding-bottom:16px}
+.builder{display:grid;grid-template-columns:1fr 1fr;gap:32px;background:var(--bg);border:1px solid var(--line);padding:28px}
+label{display:flex;gap:10px;padding:8px 0;cursor:pointer}input{accent-color:var(--b);width:18px}
+textarea{width:100%;min-height:230px;background:transparent;color:var(--ink);border:1px solid var(--line);padding:14px;font:inherit;margin-bottom:12px}
+.btn{display:inline-block;align-self:flex-start;background:var(--ink);color:var(--bg);border:0;border-radius:40px;padding:14px 30px;font:600 1rem "Inter Tight",sans-serif;text-decoration:none;cursor:pointer;margin-top:24px}
+:focus-visible{outline:3px solid var(--b);outline-offset:3px}
+@media(max-width:760px){.builder,.job{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<header><strong>Hossein Ghobadi Samani</strong><nav><a href="#services">Services</a><a href="#work">About me</a><a href="#hire">Book or hire me</a></nav></header>
+<main>
+<section data-shape="0"><h1>What can I<br>do for you?</h1>
+<p style="margin-top:28px">I’m Hossein. I teach English and I build software. Hire me for either one.</p>
+<a class="btn" href="#hire">Book or hire me</a></section>
+
+<section id="services" data-shape="1"><h2>How I can help</h2><div class="grid">
+<div><span class="big">Learn English</span><h3>Private classes</h3><p>One-to-one lessons shaped around your goals and pace.</p></div>
+<div><span class="big">Build it</span><h3>Websites and apps</h3><p>From your first idea to something your customers can use.</p></div>
+<div><span class="big">Improve it</span><h3>Faster, easier software</h3><p>I speed up what you already have and build tools that simplify daily work.</p></div>
+</div></section>
+
+<section id="work" data-shape="2"><h2>Why trust me</h2><div class="grid">
+<div><span class="big">TTC</span><h3>Licensed to teach English</h3><p>I hold a TTC teaching licence.</p></div>
+<div><span class="big">Pardisan</span><h3>Classroom experience</h3><p>I have taught private and public classes at Pardisan institute.</p></div>
+<div><span class="big">Tapsi Doctor</span><h3>Where I work now</h3><p>An online healthcare service from Iran. I help build the web products people use to reach it.</p></div>
+<div><span class="big">Alibaba Travels</span><h3>2023 to 2025</h3><p>One of Iran’s best-known travel booking companies. I worked on its websites and internal tools.</p></div>
+</div></section>
+
+<section id="hire" data-shape="4"><h2>Work with me</h2><div class="builder">
+<div id="opts"><h3>What do you need?</h3>
+<label><input type="checkbox" value="Private English classes">Private English classes</label>
+<label><input type="checkbox" value="A new software product">A new software product</label>
+<label><input type="checkbox" value="Performance improvements">A faster existing app</label>
+<label><input type="checkbox" value="Help making it easier to grow">Help making it easier to grow</label>
+<label><input type="checkbox" value="The system behind an app">The system behind an app</label>
+<label><input type="checkbox" value="A tool for my team">A tool for my team</label>
+<label><input type="checkbox" value="Advice or mentoring">Advice or mentoring</label></div>
+<div><h3>Your message</h3><textarea id="brief" aria-label="Your message"></textarea><button class="btn" id="copy">Copy message</button> <span id="status" role="status"></span><p id="contact"></p></div>
+</div></section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+if(!window.THREE)return;
+let R;const c=document.getElementById("scene");
+try{R=new THREE.WebGLRenderer({canvas:c,alpha:true,antialias:true})}catch(e){return}
+R.setPixelRatio(Math.min(devicePixelRatio,2));
+const S=new THREE.Scene(),cam=new THREE.PerspectiveCamera(45,1,.1,100);cam.position.z=11;
+const N=innerWidth<760?2200:5000,T=Math.PI*2,rnd=Math.random;
+const make=f=>{const a=new Float32Array(N*3);for(let i=0;i<N;i++)a.set(f(i,i/N),i*3);return a};
+const shapes=[
+ make((i,t)=>{const y=1-2*t,r=Math.sqrt(1-y*y),p=i*2.39996;return[3*r*Math.cos(p),3*y,3*r*Math.sin(p)]}),
+ make(i=>[(rnd()-.5)*5.5,(i%4-1.5)*1.5+(rnd()-.5)*.1,(rnd()-.5)*5.5]),
+ make((i,t)=>{const u=t*T,v=rnd()*T,r=2+Math.cos(3*u)*.9;return[r*Math.cos(2*u)+.3*Math.cos(v),r*Math.sin(2*u)+.3*Math.sin(v),Math.sin(3*u)*1.2+.3*Math.sin(v)]}),
+ make((i,t)=>{const u=t*T*7+(i%2)*Math.PI;return[1.7*Math.cos(u),(t-.5)*7.5,1.7*Math.sin(u)]}),
+ make((i,t)=>{const u=t*T,v=rnd()*T,r=3+.35*Math.cos(v);return[r*Math.cos(u),r*Math.sin(u),.35*Math.sin(v)]})];
+const g=new THREE.BufferGeometry(),pos=shapes[0].slice(),col=new Float32Array(N*3);
+g.setAttribute("position",new THREE.BufferAttribute(pos,3));g.setAttribute("color",new THREE.BufferAttribute(col,3));
+const m=new THREE.PointsMaterial({size:.04,vertexColors:true,transparent:true}),P=new THREE.Points(g,m);S.add(P);
+function theme(){const v=n=>new THREE.Color(getComputedStyle(document.documentElement).getPropertyValue(n).trim()),a=v("--a"),b=v("--b");
+ for(let i=0;i<N;i++){const k=a.clone().lerp(b,i/N);col.set([k.r,k.g,k.b],i*3)}g.attributes.color.needsUpdate=true}
+let mx=0,my=0;addEventListener("pointermove",e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+function size(){const w=innerWidth,h=innerHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.setViewOffset(w,h,w>760?-w*.22:0,0,w,h);m.opacity=w>760?.9:.45}
+addEventListener("resize",size);size();theme();
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change",theme);
+new MutationObserver(theme).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+const secs=[...document.querySelectorAll("[data-shape]")],still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let time=0;
+(function frame(){requestAnimationFrame(frame);
+ const mid=innerHeight/2,d=secs.map(e=>{const r=e.getBoundingClientRect();return Math.max(r.top-mid,mid-r.bottom,0)});
+ const to=shapes[d.indexOf(Math.min(...d))];
+ for(let i=0;i<N*3;i++)pos[i]+=(to[i]-pos[i])*(still?1:.055);
+ g.attributes.position.needsUpdate=true;
+ if(!still)time+=.0025;
+ P.rotation.y=time+mx*.6;P.rotation.x=.25+my*.4;R.render(S,cam)})();
+})();
+</script>
+<script>
+const EMAIL="";
+const $=id=>document.getElementById(id);
+function write(){
+  const picked=[...document.querySelectorAll("#opts input:checked")].map(i=>"- "+i.value);
+  $("brief").value="Hi Hossein,\n\nI need help with:\n"+(picked.join("\n")||"- ")+"\n\nDetails:\nWhen:\nBudget:\n";
+}
+$("opts").onchange=write;write();
+$("copy").onclick=async()=>{
+  try{await navigator.clipboard.writeText($("brief").value);$("status").textContent="Copied"}
+  catch(e){$("brief").select();$("status").textContent="Press Ctrl+C or Cmd+C to copy"}
+};
+$("contact").textContent=EMAIL?"Send it to "+EMAIL:"Contact details coming soon.";
+</script>
+</body>
+</html>
