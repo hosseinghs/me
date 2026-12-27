@@ -64,7 +64,8 @@ textarea{width:100%;min-height:230px;background:transparent;color:var(--ink);bor
 <label><input type="checkbox" value="The system behind an app">The system behind an app</label>
 <label><input type="checkbox" value="A tool for my team">A tool for my team</label>
 <label><input type="checkbox" value="Advice or mentoring">Advice or mentoring</label></div>
-<div><h3>Your message</h3><textarea id="brief" aria-label="Your message"></textarea><button class="btn" id="copy">Copy message</button> <span id="status" role="status"></span><p id="contact"></p></div>
+<div><h3>Your message</h3><textarea id="brief" aria-label="Your message"></textarea><button class="btn" id="copy">Copy message</button> <span id="status" role="status"></span>
+<p id="contact">Send your message to <a href="mailto:job.hghs@gmail.com">job.hghs@gmail.com</a> or connect with me on <a href="https://www.linkedin.com/in/hossein-s-286678182/">LinkedIn</a>.</p></div>
 </div></section>
 </main>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -105,7 +106,6 @@ let time=0;
 })();
 </script>
 <script>
-const EMAIL="";
 const $=id=>document.getElementById(id);
 function write(){
   const picked=[...document.querySelectorAll("#opts input:checked")].map(i=>"- "+i.value);
@@ -116,7 +116,6 @@ $("copy").onclick=async()=>{
   try{await navigator.clipboard.writeText($("brief").value);$("status").textContent="Copied"}
   catch(e){$("brief").select();$("status").textContent="Press Ctrl+C or Cmd+C to copy"}
 };
-$("contact").textContent=EMAIL?"Send it to "+EMAIL:"Contact details coming soon.";
 </script>
 </body>
 </html>
