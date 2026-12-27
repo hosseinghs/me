@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="8" fill="#3a2fd0"/>
-  <path fill="#fff" d="M6 6h6v8h8v-2h6v14h-6v-7h-8v7H6z"/>
-  <circle cx="23" cy="7" r="3" fill="#48e0d2"/>
+  <title>Hossein Ghobadi Samani</title>
+  <rect width="32" height="32" rx="9" fill="#151415"/>
+  <path fill="#f3f1f6" d="M7 6h5v9l8-3V6h5v20h-5v-9l-8 3v6H7z"/>
 </svg>
